@@ -13,7 +13,7 @@ RUN CGO_ENABLED=0 go build \
     -ldflags="-s -w -X main.version=${VERSION}" \
     -o /out/glab-docs ./cmd/glab-docs
 
-FROM alpine:3.24
+FROM alpine:3.25
 
 ARG BUILD_DATE
 ARG APP_VERSION
