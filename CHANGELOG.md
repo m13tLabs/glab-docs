@@ -1,4 +1,27 @@
 
+## [1.2.1](https://github.com/m13tLabs/glab-docs/compare/v1.2.0...v1.2.1) (2026-12-11)
+
+### Bug Fixes
+
+* **deps:** Update module github.com/gobwas/glob to v1.1.0 ([61b07ea](https://github.com/m13tLabs/glab-docs/commit/61b07ea4e2e6c88c1b1f5d98a0abf956d61b5b30))
+
+
+
+### Dependency Updates
+
+* **deps:** Update docker/login-action action to v4.7.0 ([b9af983](https://github.com/m13tLabs/glab-docs/commit/b9af98371f647799a5b9ab3c7cb67e4c95790401))
+
+* **deps:** Update docker/login-action action to v4.8.0 ([373b5e9](https://github.com/m13tLabs/glab-docs/commit/373b5e9ebb781afa3e0ea1085e9f13ffc6e46f1c))
+
+* **deps:** Update actions/setup-go action to v7.1.0 ([35037de](https://github.com/m13tLabs/glab-docs/commit/35037de140d1cbad097edd2fda5026fa7c307dde))
+
+* **deps:** Update alpine docker tag to v3.25 ([ea8e71d](https://github.com/m13tLabs/glab-docs/commit/ea8e71d463ac15a1350b4bf44908817030408c69))
+
+* **deps:** Update crazy-max/ghaction-import-gpg action to v7.1.0 ([49807c3](https://github.com/m13tLabs/glab-docs/commit/49807c3ddde75b3bf4afc3f2102ae5edef5cb3e0))
+
+
+
+
 ## [1.2.0](https://github.com/m13tLabs/glab-docs/compare/v1.1.1...v1.2.0) (2026-10-14)
 
 ### Features
